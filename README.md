@@ -219,6 +219,12 @@ Clone this repository on own GitHub account and deploy to Netlify:
 
 [![Netlify Deploy button](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/ixartz/Next-JS-Landing-Page-Starter-Template)
 
+### Deploy to ZopDay
+
+Deploy this repository to ZopCloud or your own cloud with ZopDay:
+
+[![Deploy to ZopDay](https://zop.dev/deploytozopday-inkhard.svg)](https://zop.dev/zopday/app/deploy?repo=https://github.com/ixartz/Next-JS-Landing-Page-Starter-Template&name=nextjs-landing-page&port=3000&env=ANALYZE%3Dfalse&utm_source=github&utm_medium=one_click&utm_content=next-js-landing-page-starter-template)
+
 ### VSCode information (optional)
 
 If you are VSCode users, you can have a better integration with VSCode by installing the suggested extension in `.vscode/extension.json`. The starter code comes up with Settings for a seamless integration with VSCode. The Debug configuration is also provided for frontend and backend debugging experience.
